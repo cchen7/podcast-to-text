@@ -250,4 +250,4 @@ Common regions for Speech Services:
 
 ## License
 
-Apache License 2.0 - See [LICENSE](LICENSE) file for details.
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE).
